@@ -1,0 +1,1 @@
+std::result::Result<std::result::Result<spl_token_interface::state::Mint, solana_program_error::ProgramError>, std::boxed::Box<dyn std::any::Any + std::marker::Send>>

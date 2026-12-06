@@ -1,0 +1,10 @@
+/home/maciej/re-lab/fuzz/spl-unpack-panic-repro/target/debug/deps/solana_curve25519-6b01484e3507ca8c.d: /home/maciej/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-curve25519-4.0.1/src/lib.rs /home/maciej/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-curve25519-4.0.1/src/curve_syscall_traits.rs /home/maciej/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-curve25519-4.0.1/src/edwards.rs /home/maciej/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-curve25519-4.0.1/src/errors.rs /home/maciej/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-curve25519-4.0.1/src/ristretto.rs /home/maciej/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-curve25519-4.0.1/src/scalar.rs
+
+/home/maciej/re-lab/fuzz/spl-unpack-panic-repro/target/debug/deps/libsolana_curve25519-6b01484e3507ca8c.rmeta: /home/maciej/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-curve25519-4.0.1/src/lib.rs /home/maciej/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-curve25519-4.0.1/src/curve_syscall_traits.rs /home/maciej/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-curve25519-4.0.1/src/edwards.rs /home/maciej/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-curve25519-4.0.1/src/errors.rs /home/maciej/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-curve25519-4.0.1/src/ristretto.rs /home/maciej/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-curve25519-4.0.1/src/scalar.rs
+
+/home/maciej/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-curve25519-4.0.1/src/lib.rs:
+/home/maciej/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-curve25519-4.0.1/src/curve_syscall_traits.rs:
+/home/maciej/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-curve25519-4.0.1/src/edwards.rs:
+/home/maciej/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-curve25519-4.0.1/src/errors.rs:
+/home/maciej/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-curve25519-4.0.1/src/ristretto.rs:
+/home/maciej/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-curve25519-4.0.1/src/scalar.rs:
